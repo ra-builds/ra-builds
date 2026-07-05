@@ -1,16 +1,72 @@
-## Hi there 👋
+# Hi there 👋, I'm Rehman Ahmed
 
-<!--
-**ra-builds/ra-builds** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## 🚀 About Me
 
-Here are some ideas to get you started:
+I'm a Python developer passionate about building desktop applications, AI-powered software, and automation tools.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Currently I'm focusing on:
+
+- 🐍 Python
+- 🖥️ Desktop Applications (CustomTkinter)
+- 🤖 Artificial Intelligence
+- ⚡ FastAPI
+- 🌐 React (Learning)
+
+---
+
+## 🛠️ Technologies
+
+- Python
+- SQLite
+- CustomTkinter
+- Matplotlib
+- FastAPI
+- Git & GitHub
+
+---
+
+## 📌 Featured Project
+
+### 💸 SpendWise
+
+An AI-powered Personal Finance Desktop Application built using Python, CustomTkinter and SQLite.
+
+### Features
+
+- Dashboard
+- Expense Tracking
+- Income Tracking
+- Budgets
+- Goals
+- Net Worth
+- Reports & Charts
+- AI Financial Insights
+- CSV Import
+- Global Search
+- Notifications
+- Calendar
+- Multi Currency
+- Smart Analytics
+
+🔗 Repository:
+https://github.com/ra-builds/SpendWise
+
+---
+
+## 📫 Contact
+
+📧 Email:
+**ra2776414@gmail.com**
+
+---
+
+## 🌱 Currently Learning
+
+- FastAPI
+- React
+- Machine Learning
+- System Design
+
+---
+
+⭐ Thanks for visiting my profile!
