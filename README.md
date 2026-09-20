@@ -1,12 +1,12 @@
-Hi there 👋, I'm Rehman Ahmed
+# Hi there 👋, I'm Rehman Ahmed
 
-🚀 About Me
+## 🚀 About Me
 
 I'm a self-taught web developer focused on building modern websites and digital platforms.
 
 I enjoy turning ideas into practical, user-friendly software — from restaurant websites and reservation platforms to desktop applications and automation tools.
 
-Currently I'm focusing on:
+Currently I'm focused on:
 
 - 🌐 Web Development
 - ⚛️ React
@@ -18,43 +18,39 @@ Currently I'm focusing on:
 
 ---
 
-🛠️ Technologies
+## 🛠️ Technologies
 
-Frontend
-
+**Frontend**
 - React
 - Vite
 - HTML
 - CSS
 - JavaScript
 
-Backend
-
+**Backend**
 - Python
 - FastAPI
 - SQLite
 
-Tools
-
+**Tools**
 - Git & GitHub
 - Linux
 - VS Code
 
-Also Exploring
-
+**Also Exploring**
 - Artificial Intelligence
 - Machine Learning
 - System Design
 
 ---
 
-📌 Featured Projects
+## 📌 Featured Projects
 
-🍽️ Casa Aurelia
+### 🍽️ Casa Aurelia
 
 A complete restaurant website and reservation platform built as a real-world commercial project.
 
-It demonstrates how a modern restaurant website can bring together:
+It brings together:
 
 - Responsive restaurant website
 - Digital menu
@@ -65,42 +61,35 @@ It demonstrates how a modern restaurant website can bring together:
 - Menu management
 - Customer-facing and staff-facing experiences
 
-🔗 Repository:
-https://github.com/ra-builds/Casa-Aurelia
-
-🌐 Portfolio:
-[Add your portfolio URL here]
+🔗 [View Casa Aurelia on GitHub](https://github.com/ra-builds/Casa-Aurelia)
 
 ---
 
-💸 SpendWise
+### 💸 SpendWise
 
 A personal finance desktop application built with Python, CustomTkinter and SQLite.
 
-Features
+Features include:
 
 - Dashboard
-- Expense Tracking
-- Income Tracking
-- Budgets
-- Goals
-- Net Worth
-- Reports & Charts
-- CSV Import
-- Global Search
+- Expense and income tracking
+- Budgets and goals
+- Net worth
+- Reports and charts
+- CSV import
+- Global search
 - Notifications
 - Calendar
-- Multi-Currency
-- Smart Analytics
+- Multi-currency support
+- Smart analytics
 
-🔗 Repository:
-https://github.com/ra-builds/SpendWise
+🔗 [View SpendWise on GitHub](https://github.com/ra-builds/SpendWise)
 
 ---
 
-🎯 What I'm Building
+## 🎯 What I'm Building
 
-I'm currently developing my skills around:
+I'm developing my skills and portfolio around:
 
 - Restaurant websites & digital platforms
 - Full-stack web development
@@ -113,14 +102,13 @@ My goal is to build useful software while working with real businesses and real-
 
 ---
 
-📫 Contact
+## 📫 Contact
 
-📧 Email:
-ra2776414@gmail.com
+📧 **Email:** [ra2776414@gmail.com](mailto:ra2776414@gmail.com)
 
 ---
 
-🌱 Currently Learning
+## 🌱 Currently Learning
 
 - Advanced React
 - FastAPI
